@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arun Soor</title>
+<meta name="description" content="Arun Soor, mathematician at the University of Michigan working in p-adic and rigid-analytic geometry. Papers, talks, notes and teaching.">
+<link rel="canonical" href="https://a-soor.github.io/">
+<meta property="og:title" content="Arun Soor">
+<meta property="og:description" content="Mathematician at the University of Michigan working in p-adic and rigid-analytic geometry.">
+<meta property="og:url" content="https://a-soor.github.io/">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232438a6'/%3E%3Cpath d='M16 4 28 16 16 28 4 16Z' fill='%23ffd23f'/%3E%3Cpath d='M16 4 28 16H4Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:#2438a6;--kami:#ffd23f;--line:#141d5c;
+  --bg:light-dark(#fff,#0e1230);--ink:light-dark(#12162e,#eceefa);--soft:light-dark(#4c5273,#b0b7dc);
+  --link:light-dark(#2438a6,#aebbff);--rule:light-dark(#d5d9ec,#2c3466)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "STIX Two Text","STIX Two Math",Cambria,Georgia,serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--kami);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+.wrap{max-width:1160px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+.paper-k{fill:var(--kami)}.paper-w{fill:#fff}.edge{fill:none;stroke:var(--line);stroke-width:1.1;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Header */
+.top{background:var(--blue);color:#fff;overflow:hidden}
+.top a{color:#fff}.top :focus-visible{outline-color:#fff}
+.top nav{display:flex;flex-wrap:wrap;gap:0 26px;padding-top:14px}
+.top nav a{padding:10px 0;text-decoration:none}.top nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:44px;align-items:center;padding-block:36px 56px}
+.hero h1{font-size:clamp(46px,7vw,84px);line-height:1;font-weight:500;letter-spacing:-.02em}
+.hero .post{font-size:21px;line-height:1.4;margin-top:22px;max-width:27em}
+.hero dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin-top:26px}
+.hero dt{color:#c9d1ff}
+.fig{margin:0 calc(-1*clamp(0px,(100vw - 1064px)/2 - 28px,170px)) 0 0}.fig svg{display:block;width:100%;height:auto;overflow:visible}
+.fig figcaption{font-size:15px;line-height:1.4;color:#d8deff;text-align:right;margin-top:10px}
+.creases{fill:none;stroke:#fff;stroke-width:2.4}
+.sheet{fill:#ffe14f}.layers{fill:#b84a00;fill-opacity:.15}.folds{fill:none;stroke:var(--line);stroke-width:1.8}
+
+/* Sections */
+section{padding-block:60px 8px}
+section h2{font-size:34px;line-height:1.1;font-weight:500;letter-spacing:-.01em}
+.split{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px 48px}
+.lead{font-size:21px;line-height:1.5;max-width:34em}
+h3{font-size:20px;line-height:1.3;font-weight:600}
+.sub{margin-bottom:12px}.sub:not(:first-child){margin-top:40px}
+.papers li{padding-block:18px;border-top:1px solid var(--rule)}
+.papers li:first-child{border-top:0;padding-top:0}
+.papers h3{font-size:21px;font-weight:600;max-width:32em}
+.papers p{max-width:38em;margin-top:5px}
+.papers summary{width:max-content;padding:6px 10px 6px 0;margin-top:2px;color:var(--link);cursor:pointer}.papers summary:hover{text-decoration:underline}
+.papers details p{margin:2px 0 6px;padding-left:18px;border-left:1px solid var(--rule)}.papers sub,.papers sup{line-height:0}.meta{color:var(--soft)}
+.rows li{display:grid;grid-template-columns:9em minmax(0,1fr) auto;gap:4px 20px;padding-block:9px;border-top:1px solid var(--rule)}
+.rows li:first-child{border-top:0}
+.rows time,.rows .when{color:var(--soft);font-variant-numeric:lining-nums tabular-nums}
+.rows .where{display:block;color:var(--soft)}
+.note{color:var(--soft);margin-bottom:10px;max-width:38em}
+
+/* Origami */
+.origami{background:var(--blue);color:#fff;margin-top:68px;padding-block:52px}
+.origami a{color:#fff}
+.origami .models{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:end}
+.origami .models a{display:block;font-size:20px}.origami svg,.origami img{display:block;width:100%;height:200px;object-fit:contain;object-position:0 100%;margin-bottom:12px}
+.origami p{max-width:36em;margin-top:24px}
+footer{background:var(--kami);color:var(--line);padding-block:26px}footer a{color:var(--line)}footer :focus-visible{outline-color:var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px}
+
+@media(max-width:860px){
+  .split{grid-template-columns:minmax(0,1fr);gap:18px}
+  .hero{grid-template-columns:minmax(0,1fr);padding-block:28px 36px}.fig{margin:0}
+}
+@media(max-width:560px){
+  .creases{stroke-width:4}
+  .rows li{grid-template-columns:minmax(0,1fr) auto}.rows time,.rows .when{grid-column:1/-1}
+  .origami svg,.origami img{height:130px}.top nav{gap:0 20px}
+}
+@media print{.fig,.top nav,.origami{display:none}.top,footer{background:none;color:#000}.top a,footer a,.hero dt{color:#000}}
+</style>
+</head>
+<body id="top">
+
+<header class="top"><div class="wrap">
+  <nav aria-label="Sections">
+    <a href="#research">Research</a><a href="#papers">Papers</a><a href="#talks">Talks</a><a href="#notes">Notes</a><a href="#teaching">Teaching</a><a href="#supervision">Supervision</a><a href="#origami">Origami</a>
+  </nav>
+  <div class="hero">
+    <div>
+      <h1>Arun Soor</h1>
+      <p class="post">I am a mathematician working in <i>p</i>&#8209;adic geometry. Since August 2025 I have been <a href="https://lsa.umich.edu/math/people/postdoc-faculty/soor.html">Donald J. Lewis Research Postdoctoral Assistant Professor</a> at the University of Michigan.</p>
+      <dl>
+        <dt>Email</dt><dd>lastname@umich.edu</dd>
+        <dt>Office</dt><dd>4831 East Hall, Ann Arbor</dd>
+        <dt>CV</dt><dd><a href="talks/Arun%20Soor%20-%20Curriculum%20Vitae.pdf">PDF, December 2026</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/a-soor">a-soor</a></dd>
+      </dl>
+    </div>
+    <figure class="fig">
+      <svg viewBox="36 66 1748 860" role="img" aria-label="An origami spiral: on the left its crease pattern in white lines, on the right the folded model in translucent yellow paper"><defs><g id="ce0"><path d="M494.1 -117.5L485.8 -79.6M359.7 -113.6L344.6 -74.0M494.1 -117.5L359.7 -113.6M485.8 -79.6L344.6 -74.0M359.7 -113.6L322.6 -98.6M344.6 -74.0L318.7 -73.1M485.8 -79.6L516.3 52.1M344.6 -74.0L385.3 10.9"/></g><g id="ce1"><use href="#ce0"/><use href="#ce0" transform="rotate(340.8620)scale(0.978697)"/></g><g id="ce2"><use href="#ce1"/><use href="#ce1" transform="rotate(321.7240)scale(0.957847)"/></g><g id="ce3"><use href="#ce2"/><use href="#ce2" transform="rotate(283.4479)scale(0.917471)"/></g><g id="ce4"><use href="#ce3"/><use href="#ce3" transform="rotate(206.8959)scale(0.841753)"/></g><g id="ce5"><use href="#ce4"/><use href="#ce4" transform="rotate(53.7918)scale(0.708548)"/></g><g id="ce6"><use href="#ce5"/><use href="#ce5" transform="rotate(107.5835)scale(0.502040)"/></g><g id="ce7"><use href="#ce6"/><use href="#ce6" transform="rotate(215.1670)scale(0.252044)"/></g><g id="ce8"><use href="#ce7"/><use href="#ce7" transform="rotate(70.3340)scale(0.063526)"/></g><g id="ce"><path d="M516.3 52.1L495.6 85.9M385.3 10.9L357.4 44.0M516.3 52.1L385.3 10.9M495.6 85.9L357.4 44.0M385.3 10.9L344.4 12.9M357.4 44.0L332.1 36.2"/><use href="#ce8"/></g></defs><g transform="translate(461.4 540.0)"><use class="creases" href="#ce"/></g><defs><g id="se0"><path d="M364.4 183.2L392.9 131.7M215.8 48.4L236.7 -11.4M364.4 183.2L215.8 48.4M392.9 131.7L236.7 -11.4M215.8 48.4L270.0 24.1M236.7 -11.4L275.1 -14.7M392.9 131.7L285.4 303.6M236.7 -11.4L190.1 122.2"/></g><g id="se1"><use href="#se0"/><use href="#se0" transform="rotate(339.9165)scale(0.978737)"/></g><g id="se2"><use href="#se1"/><use href="#se1" transform="rotate(319.8329)scale(0.957927)"/></g><g id="se3"><use href="#se2"/><use href="#se2" transform="rotate(279.6659)scale(0.917624)"/></g><g id="se4"><use href="#se3"/><use href="#se3" transform="rotate(199.3318)scale(0.842034)"/></g><g id="se5"><use href="#se4"/><use href="#se4" transform="rotate(38.6635)scale(0.709022)"/></g><g id="se6"><use href="#se5"/><use href="#se5" transform="rotate(77.3270)scale(0.502712)"/></g><g id="se7"><use href="#se6"/><use href="#se6" transform="rotate(154.6540)scale(0.252719)"/></g><g id="se8"><use href="#se7"/><use href="#se7" transform="rotate(309.3081)scale(0.063867)"/></g><g id="se"><path d="M285.4 303.6L330.9 264.2M190.1 122.2L231.2 72.1M285.4 303.6L190.1 122.2M330.9 264.2L231.2 72.1M190.1 122.2L250.7 117.9M231.2 72.1L269.1 82.4"/><use href="#se8"/></g><g id="sf0"><path d="M364.4 183.2L392.9 131.7L236.7 -11.4L215.8 48.4Z"/><path d="M392.9 131.7L285.4 303.6L190.1 122.2L236.7 -11.4Z"/><path d="M215.8 48.4L236.7 -11.4L275.1 -14.7L270.0 24.1Z"/><path d="M236.7 -11.4L190.1 122.2L250.7 117.9L275.1 -14.7Z"/></g><g id="sf1"><use href="#sf0"/><use href="#sf0" transform="rotate(339.9165)scale(0.978737)"/></g><g id="sf2"><use href="#sf1"/><use href="#sf1" transform="rotate(319.8329)scale(0.957927)"/></g><g id="sf3"><use href="#sf2"/><use href="#sf2" transform="rotate(279.6659)scale(0.917624)"/></g><g id="sf4"><use href="#sf3"/><use href="#sf3" transform="rotate(199.3318)scale(0.842034)"/></g><g id="sf5"><use href="#sf4"/><use href="#sf4" transform="rotate(38.6635)scale(0.709022)"/></g><g id="sf6"><use href="#sf5"/><use href="#sf5" transform="rotate(77.3270)scale(0.502712)"/></g><g id="sf7"><use href="#sf6"/><use href="#sf6" transform="rotate(154.6540)scale(0.252719)"/></g><g id="sf8"><use href="#sf7"/><use href="#sf7" transform="rotate(309.3081)scale(0.063867)"/></g><g id="sf"><path d="M285.4 303.6L330.9 264.2L231.2 72.1L190.1 122.2Z"/><path d="M190.1 122.2L231.2 72.1L269.1 82.4L250.7 117.9Z"/><use href="#sf8"/></g></defs><g transform="translate(1372.7 539.6)"><use class="sheet" href="#sf"/><use class="layers" href="#sf"/><use class="folds" href="#se"/></g></svg>
+      <figcaption>An origami spiral I designed using group theory: the crease pattern and the folded model. <a href="https://www.maths.ox.ac.uk/node/39181">How it works</a></figcaption>
+    </figure>
+  </div>
+</div></header>
+
+<main>
+<section id="research"><div class="wrap split">
+  <h2>Research</h2>
+  <div>
+    <p class="lead">I study rigid-analytic spaces and the quasi-coherent sheaves that live on them, especially six-functor formalisms and Grothendieck duality. I am also interested in <span aria-label="D">𝒟</span>-modules on rigid-analytic varieties, locally analytic representations of <i>p</i>&#8209;adic Lie groups, and the <i>p</i>&#8209;adic Langlands correspondence.</p>
+    <p style="margin-top:18px;max-width:40em">From 2021 to 2025 I was a DPhil student at the University of Oxford, supervised by Konstantin Ardakov. My thesis is <a href="https://ora.ox.ac.uk/objects/uuid:3073bf08-5f39-4f5a-8f16-7e1afddd59a8"><i>Topics in derived analytic geometry</i></a>.</p>
+  </div>
+</div></section>
+
+<section id="papers"><div class="wrap split">
+  <h2>Papers</h2>
+  <div>
+    <h3 class="sub">Analytic geometry</h3>
+    <ul class="papers">
+      <!-- To add a paper, copy one <li>…</li> block and paste it here, at the top. -->
+      <li><h3><a href="https://arxiv.org/abs/2606.10057">Ind-Banach approach to Grothendieck duality in rigid-analytic geometry</a></h3>
+        <p class="meta">Preprint, 2026. arXiv:2606.10057</p>
+        <details><summary>Abstract</summary><p>We prove a duality theorem for quasi-compactly supported cohomology of quasi-coherent sheaves on rigid-analytic spaces, with respect to a smooth and Kiehl partially-proper morphism. This includes an identification of the dualizing object with volume forms. The functional analysis underlying our theory does not use condensed mathematics, but rather Ind-Banach spaces, following Ben-Bassat–Kelly–Kremnizer.</p></details></li>
+      <li><h3><a href="https://arxiv.org/abs/2511.07792">D-cap modules are quasi-coherent sheaves on an analytic stack</a></h3>
+        <p class="meta">Preprint, 2025. arXiv:2511.07792</p>
+        <details><summary>Abstract</summary><p>We construct a fully-faithful functor of ∞-categories from complexes of D-cap modules with Fréchet cohomology to quasi-coherent sheaves on an analytic stack. We prove various descent results for ∞-categories of D-cap modules in the analytic topology.</p></details></li>
+      <li><h3><a href="https://arxiv.org/abs/2409.07592">A six-functor formalism for quasi-coherent sheaves and stratifications on rigid-analytic varieties</a></h3>
+        <p class="meta">Preprint, 2024. arXiv:2409.07592</p>
+        <details><summary>Abstract</summary><p>We develop a theory of derived rigid spaces and quasi-coherent sheaves and analytic “stratifications” on them. Amongst other things, we obtain a six-functor formalism for these quasi-coherent sheaves and analytic stratifications. We provide evidence that the category of analytic crystals is related to the theory of D-cap-modules introduced by Ardakov–Wadsley.</p></details></li>
+      <li><h3><a href="https://arxiv.org/abs/2311.03101">Quasicoherent sheaves for dagger analytic geometry</a></h3>
+        <p class="meta">To appear in <i>Israel J. Math.</i> arXiv:2311.03101</p>
+        <details><summary>Abstract</summary><p>We develop a theory of quasicoherent sheaves on dagger analytic varieties based on Ind-Banach spaces. We show that they satisfy descent in the analytic topology. We define compactly supported pushforwards and produce an adjunction <i>f</i><sub>!</sub> ⊣ <i>f</i><sup> !</sup>, and produce an excision sequence for certain inclusions of admissible open subsets. Finally, we prove a Grothendieck duality theorem.</p></details></li>
+    </ul>
+    <h3 class="sub">Random matrices</h3>
+    <ul class="papers">
+      <li><h3><a href="https://link.springer.com/article/10.1007/s11040-022-09427-4">Convergence and an explicit formula for the joint moments of the circular Jacobi β-ensemble characteristic polynomial</a></h3>
+        <p class="meta">With T. Assiotis and M. A. Gunes. <i>Mathematical Physics, Analysis and Geometry</i>, 2022. <a href="https://arxiv.org/abs/2110.05406">arXiv:2110.05406</a></p></li>
+      <li><h3><a href="https://msp.org/pmp/2021/2-3/p05.xhtml">On a distinguished family of random variables and Painlevé equations</a></h3>
+        <p class="meta">With T. Assiotis, B. Bedert and M. A. Gunes. <i>Probability and Mathematical Physics</i> 2:613–642, 2022. <a href="https://arxiv.org/abs/2009.04760">arXiv:2009.04760</a></p></li>
+      <li><h3><a href="https://iopscience.iop.org/article/10.1088/1361-6544/abfeac">Moments of generalized Cauchy random matrices and continuous-Hahn polynomials</a></h3>
+        <p class="meta">With T. Assiotis, B. Bedert and M. A. Gunes. <i>Nonlinearity</i> 34(7):4923–4943, 2021. <a href="https://arxiv.org/abs/2009.04752">arXiv:2009.04752</a></p></li>
+    </ul>
+    <h3 class="sub">Origami and materials</h3>
+    <ul class="papers">
+      <li><h3><a href="https://sinews.siam.org/Details-Page/origami-and-the-structure-of-materials">Origami and the structure of materials</a></h3>
+        <p class="meta">With H. Liu, P. Plucinsky, F. Feng and R. D. James. <i>SIAM News</i>, January/February 2022.</p></li>
+      <li><h3><a href="https://www.nature.com/articles/s41598-021-90217-3">Origami-inspired thin-film shape memory alloy devices</a></h3>
+        <p class="meta">With P. Velvaluri, P. Plucinsky, R. Lima de Miranda, R. D. James and E. Quandt. <i>Scientific Reports</i> 11(1):10988, 2021.</p></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="talks"><div class="wrap split">
+  <h2>Talks</h2>
+  <ul class="rows">
+    <!-- To add a talk, copy one <li>…</li> line and paste it here, at the top. -->
+    <li><time datetime="2026-04">April 2026</time><span>GLNT seminar, University of Michigan</span></li>
+    <li><time datetime="2025-07">July 2025</time><span>Seminar Darstellungstheorie, Wuppertal</span></li>
+    <li><time datetime="2025-06">June 2025</time><span>ETHZ–UZH–Sbg Arithmetic and Geometry workshop, Alpbach</span></li>
+    <li><time datetime="2025-05">May 2025</time><span>Stacky interpretation of D-cap modules <span class="where"><a href="https://www.maths.ox.ac.uk/node/71316">Algebra seminar</a>, Oxford</span></span></li>
+    <li><time datetime="2025-03">March 2025</time><span>GLNT seminar, University of Michigan</span></li>
+    <li><time datetime="2025-03">March 2025</time><span>Geometry seminar, UT Austin</span></li>
+    <li><time datetime="2025-01">January 2025</time><span>Six-functor formalisms and derived geometry <span class="where">Junior Algebraic Geometry Seminar, Warwick</span></span></li>
+    <li><time datetime="2025-01">January 2025</time><span>A six-functor formalism for quasi-coherent sheaves and crystals on rigid-analytic varieties <span class="where">BIMSA Algebraic Geometry seminar, online</span></span><a href="talks/BIMSA_AG_seminar.pdf">Slides</a></li>
+    <li><time datetime="2024-11">November 2024</time><span>What is a six-functor formalism and how do we construct one? <span class="where">Hodge Club, Edinburgh</span></span></li>
+    <li><time datetime="2024-06">June 2024</time><span>A six-functor formalism for analytic 𝒟-modules on rigid-analytic varieties <span class="where">Seminario de Geometría No Conmutativa del Atlántico Sur, Buenos Aires, online</span></span><a href="https://youtu.be/8MtFcThE_4E">Video</a></li>
+    <li><time datetime="2023-02">February 2023</time><span>Localisation of locally analytic representations <span class="where">Junior algebra seminar, Oxford</span></span></li>
+    <li><time datetime="2022-03">March 2022</time><span>Joint moments of characteristic polynomials of random unitary matrices <span class="where">Junior Number Theory Seminar, Oxford</span></span><a href="talks/junior_number_theory_seminar_arun_28th_feb.pdf">Slides</a></li>
+    <li><time datetime="2021-05">May 2021</time><span>Origami with conformal and helical symmetry <span class="where">SIAM MS21 conference, online</span></span><a href="talks/SIAM_MS20_presentation.pdf">Slides</a></li>
+  </ul>
+</div></section>
+
+<section id="notes"><div class="wrap split">
+  <h2>Study group notes</h2>
+  <div>
+  <p class="note">Talks given in learning seminars, in Oxford unless stated. Use the notes at your own risk.</p>
+  <ul class="rows">
+    <li><time datetime="2025-10">October 2025</time><span>Iwasawa cohomology <span class="where">Euler systems, Michigan</span></span><a href="talks/Iwasawa_cohomology.pdf">Notes</a></li>
+    <li><time datetime="2025-03">March 2025</time><span>Gal(<span style="text-decoration:overline">Q</span><sub><i>p</i></sub>/Q<sub><i>p</i></sub>) as a geometric fundamental group <span class="where"><i>p</i>&#8209;adic geometry</span></span><a href="talks/GalE_as_a_geometric_fundamental_group%20(2).pdf">Notes</a></li>
+    <li><time datetime="2024-11">November 2024</time><span>Hodge structures and Shimura varieties <span class="where">Shimura varieties</span></span></li>
+    <li><time datetime="2024-03">March 2024</time><span>(φ, Γ)-modules <span class="where">Montreal functor</span></span><a href="talks/phi_gamma_modules.pdf">Notes</a></li>
+    <li><time datetime="2024-03">March 2024</time><span>Galois representation associated to a weight 2 modular form <span class="where">Global reciprocity</span></span><a href="talks/eichler_shimura_congruence_relation.pdf">Notes</a></li>
+    <li><time datetime="2023-05">May 2023</time><span>Some perspectives on differential operators <span class="where">Geometric Langlands</span></span><a href="talks/geom_langlands_talk_Dmodules.pdf">Notes</a></li>
+    <li><time datetime="2023-02">February 2023</time><span>Period morphism and tower <span class="where">Rapoport–Zink spaces</span></span></li>
+    <li><time datetime="2022-11">November 2022</time><span>Divisors on <i>Y</i>/φ<sup>ℤ</sup> <span class="where">Fargues–Fontaine curve</span></span></li>
+    <li><time datetime="2022-11">November 2022</time><span>Eichler–Shimura isomorphism <span class="where">Galois representations and modularity</span></span><a href="talks/eichler_shimura_isomorphism_notes.pdf">Notes</a></li>
+    <li><span class="when">May–June 2022</span><span>Locally analytic vectors of completed cohomology <span class="where">series of talks</span></span></li>
+    <li><time datetime="2022-02">February 2022</time><span>Weil groups, Weil–Deligne representations and class field theory <span class="where">Langlands</span></span></li>
+    <li><time datetime="2022-02">February 2022</time><span>Hodge–Tate representations <span class="where"><i>p</i>&#8209;adic Hodge theory</span></span></li>
+  </ul></div>
+</div></section>
+
+<section id="teaching"><div class="wrap split">
+  <h2>Teaching and service</h2>
+  <div>
+  <h3 class="sub">University of Michigan</h3>
+  <ul class="rows">
+    <li><span class="when">Fall 2026</span><span>Instructor, MATH 115 Calculus I (two sections)</span></li>
+    <li><span class="when">Fall 2025</span><span>Instructor, MATH 115 Calculus I (two sections)</span></li>
+  </ul>
+  <h3 class="sub">University of Oxford</h3>
+  <p class="note">I was Lecturer II in Mathematics at Magdalen College from 2022 to 2025. Courses are college tutorials unless stated.</p>
+  <ul class="rows">
+    <li><span class="when">Hilary 2025</span><span>Topology; Dynamics</span></li>
+    <li><span class="when">Michaelmas 2024</span><span>Metric Spaces and Complex Analysis; Geometry</span></li>
+    <li><span class="when">Trinity 2024</span><span>Constructive Mathematics</span></li>
+    <li><span class="when">Hilary 2024</span><span>Topology; Dynamics; tutor for Introduction to Schemes</span></li>
+    <li><span class="when">Michaelmas 2023</span><span>Metric Spaces and Complex Analysis; Geometry</span></li>
+    <li><span class="when">Trinity 2023</span><span>Group Theory; Multidimensional Analysis; Constructive Mathematics</span></li>
+    <li><span class="when">Hilary 2023</span><span>Topology; Dynamics; tutor for Introduction to Schemes</span></li>
+    <li><span class="when">Michaelmas 2022</span><span>Metric Spaces and Complex Analysis; teaching assistant for Modular Forms and Galois Theory</span></li>
+    <li><span class="when">Trinity 2022</span><span>Number Theory; revision classes for Metric Spaces and Complex Analysis</span></li>
+    <li><span class="when">Hilary 2022</span><span>Teaching assistant, Algebraic Number Theory</span></li>
+    <li><span class="when">Michaelmas 2021</span><span>Teaching assistant, Introduction to Representation Theory</span></li>
+  </ul>
+  <h3 class="sub">Organising</h3>
+  <ul class="rows">
+    <li><span class="when">2023–2025</span><span>Organiser, <a href="https://www.maths.ox.ac.uk/events/past/654">Junior Number Theory Seminar</a>, Oxford</span></li>
+    <li><span class="when">2024</span><span>Organiser, <a href="https://y-rant.github.io/historic/YRANT6/">Y-RANT VI</a> (Young Researchers in Algebraic Number Theory), Oxford</span></li>
+    <li><span class="when">2020–2021</span><span>President, <a href="https://www.invariants.org.uk/">the Invariants</a>, Oxford’s student maths society</span></li>
+  </ul></div>
+</div></section>
+
+<section id="supervision"><div class="wrap split">
+  <h2>Supervision</h2>
+  <ul class="rows">
+    <li><span class="when">May–August 2026</span><span>Ben Singer (Dartmouth), <a href="https://lsa.umich.edu/content/dam/math-assets/reu-su22/2026/Singer,%20Benjamin_Derived_Complex_Geometry.pdf"><i>Derived Relative Geometry and Applications to Complex Geometry</i></a><span class="where">University of Michigan REU</span></span></li>
+    <li><span class="when">May–August 2026</span><span>Grant Hacking (Harvard), <a href="https://lsa.umich.edu/content/dam/math-assets/reu-su22/2026/Hacking,Grant_D-Modules%20and%20Beilinson-Bernstein%20Localization.pdf"><i>𝒟-modules and Beilinson–Bernstein localization</i></a><span class="where">University of Michigan REU</span></span></li>
+  </ul>
+</div></section>
+
+<section id="origami" class="origami"><div class="wrap split">
+  <h2>Origami</h2>
+  <div>
+    <div class="models">
+      <a href="misc/lion-diagram-fixed.pdf"><img src="img/lion.png" alt="" width="742" height="509">Lion, 2017: diagrams</a>
+      <a href="misc/302_soor_collie.pdf"><svg preserveAspectRatio="xMinYMax" viewBox="78 146 394 288" aria-hidden="true"><path class="paper-w" d="M365.4 337.4L358.5 392.1L383.2 349.5Z"/><path class="paper-w" d="M157.2 262.1L114.8 256.3L123.1 251.8Z"/><path class="paper-w" d="M184.1 429.6L223.2 360L226.4 360.6Z"/><path class="paper-w" d="M131.1 379.4L169 346.6L170.7 347.5Z"/><path class="paper-k" d="M 109.3 248.0 L 156.8 262.1 L 152.1 210.5 L 158.4 202.0 L 146.9 200.6 L 124.3 219.8 L 116.4 217.9 Z M 109.3 248.0"/><path class="paper-k" d="M 181.8 168.9 L 207.8 190.3 L 206.4 195.1 L 265.9 250.8 L 271.0 247.8 L 272.2 250.0 L 329.3 216.1 L 441.3 261.3 L 458.6 285.9 L 402.9 295.2 L 355.3 312.2 L 345.6 318.6 L 269.4 369.1 L 265.7 371.5 L 173.7 202.0 Z M 181.8 168.9"/><path class="paper-k" d="M 165.6 189.2 C 165.5 188.8 161.7 180.8 157.2 171.2 C 152.7 161.7 149.0 153.8 148.9 153.7 C 148.9 153.5 176.1 173.5 176.6 174.1 C 176.9 174.3 176.7 174.6 171.5 182.0 C 168.5 186.2 166.0 189.7 166.0 189.7 C 165.9 189.8 165.8 189.5 165.6 189.2 Z M 165.6 189.2"/><path class="paper-k" d="M 367.8 330.3 L 353.8 314.2 L 354.7 313.4 C 355.6 312.7 356.5 312.3 366.2 308.9 C 372.0 306.9 376.8 305.3 376.8 305.3 C 376.9 305.4 382.0 345.9 381.9 346.1 C 381.9 346.2 375.5 339.1 367.8 330.3 Z M 367.8 330.3"/><path class="paper-k" d="M 363.3 332.3 C 354.3 325.0 346.9 318.9 346.9 318.8 C 346.9 318.7 346.9 318.6 347.0 318.5 C 347.2 318.2 352.7 314.5 352.8 314.6 C 352.8 314.6 358.9 321.6 366.3 330.0 C 373.7 338.5 379.8 345.5 379.7 345.5 C 379.7 345.6 372.3 339.6 363.3 332.3 Z M 363.3 332.3"/><path class="paper-k" d="M 358.6 332.0 C 350.1 326.1 343.0 321.2 343.0 321.1 C 343.0 321.0 343.6 320.6 344.3 320.1 L 345.7 319.2 L 359.9 330.8 C 367.8 337.2 374.3 342.5 374.4 342.6 C 375.3 343.5 372.1 341.3 358.6 332.0 Z M 358.6 332.0"/><path class="paper-k" d="M 369.9 372.9 C 369.9 372.9 372.6 368.3 375.7 362.8 C 378.8 357.2 381.4 352.7 381.4 352.7 C 381.5 352.7 380.1 355.5 379.4 356.9 C 377.3 360.8 374.5 365.7 371.1 371.5 L 370.1 373.0 L 370.0 373.0 L 369.9 373.0 Z M 369.9 372.9"/><path class="paper-w" d="M 265.8 372.3 L 173.9 202.2 L 181.3 169.1 L 152.2 210.2 L 166.4 345.5 L 226.4 360.9 L 183.6 429.9 Z M 265.8 372.3"/><path class="paper-w" d="M 146.5 201.1 L 147.6 152.0 L 165.9 190.8 L 159.0 201.6 Z M 146.5 201.1"/><path class="paper-w" d="M 141.9 260.4 L 138.5 322.6 L 163.6 324.3 L 157.3 262.7 Z M 141.9 260.4"/><path class="paper-w" d="M 170.7 347.5 L 131.1 379.4 L 198.4 354.0 Z M 170.7 347.5"/><path class="paper-w" d="M 89.3 210.2 L 124.1 220.2 L 145.5 201.2 Z M 89.3 210.2"/><path class="paper-w" d="M 89.8 211.3 L 109.1 248.0 L 116.4 218.1 Z M 89.8 211.3"/><path class="paper-w" d="M 146.1 200.6 L 84.3 205.2 L 81.5 236.9 L 89.2 209.8 Z M 146.1 200.6"/><path class="paper-w" d="M 89.2 210.7 L 81.5 236.5 L 108.7 247.8 Z M 89.2 210.7"/><path class="paper-k" d="M 353.1 314.2 L 382.8 348.1 L 377.3 304.5 L 355.3 312.2 Z M 353.1 314.2"/><path class="paper-w" d="M 458.4 285.7 L 468.7 285.2 L 466.6 272.9 L 441.7 261.2 Z M 458.4 285.7"/><path class="edge" stroke-opacity=".45" d="M181.8 168.5L191.9 187.2M191.9 187.2L208.1 190.1M191.9 187.2L174.2 201.6M174.2 201.6L152.6 209.9M146.9 200.2L166.3 190.4M154.1 227.2L119.5 249.8M138.6 322.6L163.4 313.9M221.8 281.2L346.3 318.2M329.8 216.0L289.4 271.4M442.8 261.4L469.4 284.8"/><path class="edge" d="M 265.8 372.3 L 173.9 202.2 L 181.3 169.1 L 152.2 210.2 L 166.4 345.5 L 226.4 360.9 L 183.6 429.9 Z M 265.8 372.3"/><path class="edge" d="M 146.5 201.1 L 147.6 152.0 L 165.9 190.8 L 159.0 201.6 Z M 146.5 201.1"/><path class="edge" d="M 141.9 260.4 L 138.5 322.6 L 163.6 324.3 L 157.3 262.7 Z M 141.9 260.4"/><path class="edge" d="M 266.1 372.3 L 226.4 360.6"/><path class="edge" d="M 170.7 347.5 L 131.1 379.4 L 198.4 354.0 Z M 170.7 347.5"/><path class="edge" d="M 89.3 210.2 L 124.1 220.2 L 145.5 201.2 Z M 89.3 210.2"/><path class="edge" d="M 89.8 211.3 L 109.1 248.0 L 116.4 218.1 Z M 89.8 211.3"/><path class="edge" d="M 146.1 200.6 L 84.3 205.2 L 81.5 236.9 L 89.2 209.8 Z M 146.1 200.6"/><path class="edge" d="M 89.2 210.7 L 81.5 236.5 L 108.7 247.8 Z M 89.2 210.7"/><path class="edge" d="M 109.3 248.0 L 156.8 262.1 L 152.1 210.5 L 158.4 202.0 L 146.9 200.6 L 124.3 219.8 L 116.4 217.9 Z M 109.3 248.0"/><path class="edge" d="M 157.2 262.1 L 114.8 256.3 L 123.1 251.8"/><path class="edge" d="M 181.8 168.9 L 207.8 190.3 L 206.4 195.1 L 265.9 250.8 L 271.0 247.8 L 272.2 250.0 L 329.3 216.1 L 441.3 261.3 L 458.6 285.9 L 402.9 295.2 L 355.3 312.2 L 345.6 318.6 L 269.4 369.1 L 265.7 371.5 L 173.7 202.0 Z M 181.8 168.9"/><path class="edge" d="M 206.4 194.9 L 199.6 242.6 L 268.9 367.7 L 288.9 271.8 L 272.2 250.1"/><path class="edge" d="M 266.0 250.9 L 288.6 271.7"/><path class="edge" d="M 200.4 241.3 L 210.7 199.1"/><path class="edge" d="M 191.8 187.1 L 199.3 241.3"/><path class="edge" d="M 147.7 152.0 L 177.6 174.1"/><path class="edge" d="M 353.1 314.2 L 382.8 348.1 L 377.3 304.5 L 355.3 312.2 Z M 353.1 314.2"/><path class="edge" d="M 346.2 319.0 L 383.2 349.1"/><path class="edge" d="M 341.8 321.1 L 383.2 349.5"/><path class="edge" d="M 365.4 337.4 L 358.5 392.1 L 382.8 349.5"/><path class="edge" d="M 358.9 391.8 C 385.6 349.9 383.0 348.9 383.0 348.9"/><path class="edge" d="M 458.4 285.7 L 468.7 285.2 L 466.6 272.9 L 441.7 261.2 Z M 458.4 285.7"/><path class="edge" d="M 354.4 313.1 L 329.1 216.2"/><path class="edge" d="M 184.1 429.6 L 223.2 360.0"/><path class="edge" d="M 131.6 378.6 L 169.0 346.6"/><path class="edge" d="M 397.9 243.9 L 402.2 295.5"/><path class="edge" d="M 367.8 330.3 L 353.8 314.2 L 354.7 313.4 C 355.6 312.7 356.5 312.3 366.2 308.9 C 372.0 306.9 376.8 305.3 376.8 305.3 C 376.9 305.4 382.0 345.9 381.9 346.1 C 381.9 346.2 375.5 339.1 367.8 330.3 Z M 367.8 330.3"/></svg>Collie, 2016: diagrams</a>
+    </div>
+    <p>I design origami models and draw the folding diagrams.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Arun Soor</span><span>Department of Mathematics, University of Michigan</span><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
